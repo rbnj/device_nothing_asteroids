@@ -491,6 +491,7 @@ PRODUCT_PACKAGES += \
     AsteroidsApertureOverlay \
     AsteroidsEuiccPolicyOverlay \
     AsteroidsFrameworksOverlay \
+    AsteroidsLauncher3Overlay \
     AsteroidsMainlineWifiOverlay \
     AsteroidsProMainlineWifiOverlay \
     AsteroidsProSettingsProviderOverlay \
