@@ -40,16 +40,16 @@
         <point>60,-1700</point>
         <point>100,0</point> -->
         <point>1,-7000</point>
-        <point>10,-5673</point>
-        <point>20,-4709</point>
-        <point>30,-3821</point>
-        <point>40,-3091</point>
-        <point>50,-2609</point>
-        <point>60,-2127</point>
-        <point>70,-1645</point>
-        <point>80,-1164</point>
-        <point>90,-682</point>
-        <point>100,-200</point>
+        <point>10,-6000</point>
+        <point>20,-5400</point>
+        <point>30,-4800</point>
+        <point>40,-4200</point>
+        <point>50,-3700</point>
+        <point>60,-3200</point>
+        <point>70,-2900</point>
+        <point>80,-2600</point>
+        <point>90,-2300</point>
+        <point>100,-2000</point>
     </reference>
     <reference name="DEFAULT_DEVICE_CATEGORY_HEADSET_VOLUME_CURVE">
     <!--Default Volume Curve -->
