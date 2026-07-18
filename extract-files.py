@@ -98,6 +98,8 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libcodec2_shim.so'),
     'vendor/lib64/libwa_sat.so': blob_fixup()
         .binary_regex_replace(b'/system\x00', b'/vendor\x00'),
+    'vendor/etc/init/vendor.qti.media.c2@1.0-service.rc': blob_fixup()
+        .regex_replace(r'writepid\s+/dev/cpuset/foreground/tasks', 'task_profiles ProcessCapacityHigh HighPerformance'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
