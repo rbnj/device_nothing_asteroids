@@ -479,6 +479,9 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     android.hardware.nfc-service.st
 
+PRODUCT_PACKAGES += \
+    NothingFelicaDisabler
+
 # Netmgr
 PRODUCT_SYSTEM_EXT_PROPERTIES += \
     persist.vendor.data.mode=concurrent
