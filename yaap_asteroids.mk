@@ -15,8 +15,8 @@ PRODUCT_MANUFACTURER := Nothing
 PRODUCT_MODEL := A059
 PRODUCT_NAME := yaap_asteroids
 
-PRODUCT_AAPT_CONFIG := xxxhdpi
-PRODUCT_AAPT_PREF_CONFIG := xxxhdpi
+PRODUCT_AAPT_CONFIG := xxhdpi
+PRODUCT_AAPT_PREF_CONFIG := xxhdpi
 
 # Boot animation
 scr_resolution := 1084
